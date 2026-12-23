@@ -43,7 +43,7 @@ dev = [
     "pytest-cov>=5.0.0",
     "httpx>=0.27.0",
     "ruff==0.17.3",  # keep in sync with .pre-commit-config.yaml and CI
-    "mypy==2.4.1",
+    "mypy==2.5.0",
     "types-requests",
     "reportlab>=4.2.0",      # test fixtures + scripts/seed_demo_docs.py
 ]
